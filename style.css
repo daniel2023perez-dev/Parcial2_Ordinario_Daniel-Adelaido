@@ -1,0 +1,16 @@
+.tabla {
+    margin: 10px;
+    width: 100%;
+    padding: 5px;
+    background-color: #c07a51;
+    border-collapse: collapse;
+}
+.tabla .t2 {
+    background-color: #683619;
+    color: rgb(0, 0, 0);
+
+}
+.tabla .t1 {
+    background-color: #c07a51;
+    color: rgb(0, 0, 0);
+}
